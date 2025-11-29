@@ -1,8 +1,30 @@
 # Виртуальное окружение.
 venv/
+.env
 
 # Ускоритель кода.
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 
 # Среда разработки.
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Сборки.
+build/
+dist/
+*.spec
+
+# Данные игры.
+game_record.json
+save.bat
+*.sav
+
+# Операционная система.
+.DS_Store
+Thumbs.db
